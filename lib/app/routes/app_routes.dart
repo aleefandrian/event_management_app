@@ -8,6 +8,9 @@ abstract class Routes {
   static const TASK = _Paths.TASK;
   static const PROFILE = _Paths.PROFILE;
   static const SIGN_UP = _Paths.SIGN_UP;
+  static const USERS = _Paths.USERS;
+  static const DIVISIONS = _Paths.DIVISIONS;
+  static const EVENTS = _Paths.EVENTS;
 }
 
 abstract class _Paths {
@@ -17,4 +20,7 @@ abstract class _Paths {
   static const TASK = '/task';
   static const PROFILE = '/profile';
   static const SIGN_UP = '/sign-up';
+  static const USERS = '/users';
+  static const DIVISIONS = '/divisions';
+  static const EVENTS = '/events';
 }
