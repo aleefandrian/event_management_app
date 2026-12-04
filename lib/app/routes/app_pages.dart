@@ -30,32 +30,38 @@ class AppPages {
       name: _Paths.LOGIN,
       page: () => const LoginView(),
       binding: LoginBinding(),
+      transition: Transition.noTransition,
     ),
     GetPage(name: _Paths.TASK, page: () => TaskView(), binding: TaskBinding()),
     GetPage(
       name: _Paths.PROFILE,
       page: () => ProfileView(),
       binding: ProfileBinding(),
+      transition: Transition.noTransition,
     ),
     GetPage(
       name: _Paths.SIGN_UP,
       page: () => const SignUpView(),
       binding: SignUpBinding(),
+      transition: Transition.noTransition,
     ),
     GetPage(
       name: _Paths.USERS,
       page: () => UsersView(),
       binding: UsersBinding(),
+      transition: Transition.noTransition,
     ),
     GetPage(
       name: _Paths.DIVISIONS,
       page: () => DivisionsView(),
       binding: DivisionsBinding(),
+      transition: Transition.noTransition,
     ),
     GetPage(
       name: _Paths.EVENTS,
       page: () => EventsView(),
       binding: EventsBinding(),
+      transition: Transition.noTransition,
     ),
   ];
 }

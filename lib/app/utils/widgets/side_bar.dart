@@ -24,7 +24,7 @@ class SideBar extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.start,
             children: [
               Container(
-                height: 72, // Sejajar persis dengan tinggi NavBar
+                height: 72,
                 alignment: Alignment.center,
                 decoration: const BoxDecoration(
                   border: Border(
@@ -57,6 +57,11 @@ class SideBar extends StatelessWidget {
                 title: "Events",
                 icon: LucideIcons.monitorActivity,
                 route: Routes.EVENTS,
+              ),
+               _buildMenuItem(
+                title: "Profile",
+                icon: LucideIcons.user,
+                route: Routes.PROFILE,
               ),
             ],
           ),
